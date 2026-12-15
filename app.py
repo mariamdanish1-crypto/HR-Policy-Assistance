@@ -30,7 +30,7 @@ st.caption(
 # =========================================================
 
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
-GROQ_MODEL = "llama-3.1-8b-instant"
+GROQ_MODEL = "openai/gpt-oss-20b"
 
 CHUNK_SIZE = 800
 CHUNK_OVERLAP = 100
